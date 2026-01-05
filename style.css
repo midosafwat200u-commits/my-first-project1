@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+header {
+    background-color: #000000;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    color: white;
+}
+ul {
+    list-style-type: none;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+header h2 {
+    font-size: 24px;
+    text-transform: uppercase;
+}
+header nav ul li a {
+    text-transform: uppercase;
+    cursor: pointer;
+    padding: 6px 15px;
+    transition: background 0.3s, color 0.3s, transform 0.3s;
+
+
+}
+header ul li a:hover, .active{
+    background: #434040;
+    color: #ffffff;
+    border-radius: 20px;
+     transform: translateY(-2px);
+    cursor: pointer;
+
+}
+body {
+   background-color: #121212;
+      font-family:'Space Grotesk', system-ui ,sans-serif; 
+
+}
+main {
+    text-align: center;
+    color: white;
+    margin-top: 140px;
+    animation: fadeUp 1s ease 0.2s forwards;
+
+}
+main h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+   
+}
+main p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #bbbbbb;
+}
+button {
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s ease;
+}   
+button:hover {
+  background-color: #2563EB;
+  transform: translateY(-3px);
+}
+ul li {
+  margin-left: 10px;
+}
+
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+         padding: 10px 0;
+    }
+    ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    ul li {
+        margin: 10px 0;
+    }
+    main h1 {
+        font-size: 32px;
+        font-weight: 600;
+    }
+      header h2 {
+    margin-bottom: 10px;
+  }
+  main p {
+    font-size: 16px;
+    font-weight: 400;
+  }
+  button {
+    font-weight : 600;
+  }
+}
